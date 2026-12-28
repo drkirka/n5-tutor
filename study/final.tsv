@@ -1,0 +1,25 @@
+id	topic	question	check
+F01	past	Last week I did not see a film. Is 先週、映画を見ません polite and correct for that meaning?	Use 見ませんでした for the past negative. The original is polite but does not mark the past.
+F02	object	In 手紙を書きます what is the role of を and how do you pronounce it?	The letter is the direct object. を is pronounced like お in standard speech.
+F03	exist	Can I use あります in a sentence that says my grandparents are at home?	For the grandparents use います in ordinary polite speech.
+F04	location	In a swimming pool I swim. For this meaning should I say プールで泳ぎます or プールに泳ぎます?	Choose で for the place of the activity.
+F05	time	Is 午後四時ごろ a precise appointment at four in the morning?	Afternoon and approximate. It means around 4 p.m.
+F06	topic	In 田中さんは旅行が好きです who likes what? Explain は briefly.	Tanaka likes travelling. は marks the topic. Do not assign a gender.
+F07	omit	If my classmate asks what I do on Saturdays can I just say 働きます?	Yes. The listener knows the speaker is talking about themself. Do not require 私は.
+F08	exchange	Does 弟にかばんをあげました mean my younger brother gave me a bag?	No. The younger brother is the recipient of the bag. The giver is omitted.
+F09	exist	I see a school building to my right. Is 右に学校がいます correct?	学校 here is a building. Use あります.
+F10	time	What does 五時間寝ました tell you? Did I go to sleep at five?	It tells us the duration of five hours. The start time is unknown.
+F11	object	What does を mark in 靴を買いました? Does it mark the person who paid?	It marks the thing bought, the shoes. It does not identify the buyer.
+F12	omit	My friend asked if the library is quiet. Can 静かです refer to the library without saying 図書館は?	Yes. The topic can be recovered from the previous question.
+F13	location	Why is に possible in スーパーに行きました but で used in スーパーで肉を買いました?	The supermarket is a destination in the first case and the place of purchase in the second.
+F14	exchange	In 私は母に写真をもらいました who gave the photo and who received it?	The speaker received the photo from their mother. Do not infer borrowing.
+F15	past	Change 聞きました to the polite negative for the same past time. Give the reading in hiragana.	聞きませんでした and ききませんでした. Keep past tense and polite form.
+F16	topic	In 今日は忙しいです is today the person who is busy? Explain the particle.	今日は sets a time topic. It does not name the busy person.
+F17	omit	When I introduce myself, does 大学生です tell you my name? Explain how we know who the student is.	It gives student status but no name. Context identifies the speaker in a self-introduction.
+F18	exist	In a pet shop I want to say there are three live fish. Is 魚が三匹あります a good choice?	Use います for the live fish. Keep the number three.
+F19	exchange	A classmate said 先生にペンを借りました. Was the pen a gift from the teacher?	借りました means borrowed from the teacher. There is no gift.
+F20	past	Do 昨日走りませんでした and 昨日走りました both say that I ran?	Only the second is affirmative. Both are past. The first is negative.
+F21	topic	Does は always mark the person who performs an action? Use 朝は寒いです as your example.	No. Here 朝は gives the topic or time frame. An actor is not required.
+F22	location	For a train trip to Osaka, can I mark the destination with に in 大阪に行きます?	Yes. Osaka is the destination. Do not claim that に is mandatory for every trip.
+F23	time	Does 六時に働きます say that I work for six hours? How would you express the duration?	It refers to a clock time. 六時間 expresses a six-hour duration.
+F24	object	A book shows 音楽を聞きます. Should I pronounce the particle with the same initial w as in water?	No. The standard pronunciation of the particle を is お. Do not confuse spelling and pronunciation.

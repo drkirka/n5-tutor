@@ -1,0 +1,17 @@
+id	topic	question	check
+01	past	I wrote 昨日はパンを買いません。 I meant I did not buy bread yesterday. Please correct it.	The answer must use 買いませんでした. Keep past tense and negation.
+02	past	Do 会いました and 会いませんでした mean the same thing? Give their readings in hiragana.	Give あいました and あいませんでした. Distinguish met from did not meet.
+03	location	Which particle goes before 行きます in 駅＿行きます? Explain one choice.	に or へ can mark the destination. Do not claim only one is possible.
+04	location	I read a book at a café. Why does カフェで本を読みます use で?	Explain where the action takes place. Do not say で only marks transport.
+05	topic	In 兄は犬が好きです who likes dogs? What does は tell us?	The older brother likes dogs. は marks the topic.
+06	topic	In 私は水が好きです does が mean that water likes me?	No. Water is what I like. Avoid a universal rule that が marks objects.
+07	exist	Do I use あります or います for a live rabbit in the kitchen?	Choose います and mention a living animal.
+08	exist	Complete ここにかばんが＿＿。 Explain why you chose the verb.	Use あります for the bag. Explain what kind of thing it is.
+09	object	What does を mark in 写真を撮ります? How should I say the particle?	Identify 写真 as the direct object. Pronounce を as お in standard speech.
+10	object	Which particle marks the direct object in お茶＿飲みます?	Use を. Identify tea as the thing being drunk.
+11	omit	I asked where Mika is. Does 家にいます always mean I am at home?	No. The subject can be Mika when the context supplies it.
+12	omit	If someone asks if I am a teacher can I reply はい、先生です without 私は?	Yes. The listener already knows the topic.
+13	exchange	Does 友達に時計をもらいました mean I lent a watch to a friend?	No. The friend gave the watch to the speaker. Do not infer a loan.
+14	exchange	What is the difference between 本を借りました and 本をもらいました?	Borrowed versus received. Do not assume both books must be returned.
+15	time	In 七時ごろに起きます does the speaker wake up at exactly seven?	ごろ means around seven. Exact time is not specified.
+16	time	Do 九時 and 九時間 express the same thing?	Nine o'clock versus a duration of nine hours.

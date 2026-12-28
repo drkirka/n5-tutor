@@ -1,0 +1,1341 @@
+{
+  "date": "2026-12-28",
+  "models": {
+    "qwen": {
+      "tag": "qwen3:4b-instruct",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "median_s": 0.124,
+      "vram_mib": 2738,
+      "warmup_s": 3.053
+    },
+    "plamo": {
+      "tag": "hf.co/pfnet/plamo-3-translate-2b-GGUF:Q4_K_M",
+      "digest": "fbacc11f418cd5e1e702ce8f2f523ec211a31c050b62602ff322f42d47c2c179",
+      "median_s": 0.082,
+      "vram_mib": 1737,
+      "warmup_s": 3.395
+    }
+  },
+  "results": [
+    {
+      "case": 1,
+      "task": "en-ja",
+      "question": "I did not drink tea yesterday.",
+      "model": "plamo",
+      "answer": "昨日はお茶を飲みませんでした。",
+      "ms": 67,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 1,
+      "task": "en-ja",
+      "question": "I did not drink tea yesterday.",
+      "model": "qwen",
+      "answer": "昨日、私はお茶を飲んでいませんでした。",
+      "ms": 171,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 2,
+      "task": "en-ja",
+      "question": "I drank tea yesterday.",
+      "model": "qwen",
+      "answer": "昨日、私は茶を飲みました。",
+      "ms": 132,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 2,
+      "task": "en-ja",
+      "question": "I drank tea yesterday.",
+      "model": "plamo",
+      "answer": "昨日はお茶を飲みました。",
+      "ms": 64,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 3,
+      "task": "ja-en",
+      "question": "私は今朝、コーヒーを飲みませんでした。",
+      "model": "qwen",
+      "answer": "I did not drink coffee this morning.",
+      "ms": 138,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 3,
+      "task": "ja-en",
+      "question": "私は今朝、コーヒーを飲みませんでした。",
+      "model": "plamo",
+      "answer": "I didn't drink any coffee this morning.",
+      "ms": 79,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 4,
+      "task": "ja-en",
+      "question": "私は今朝、コーヒーを飲みました。",
+      "model": "qwen",
+      "answer": "I drank coffee this morning.",
+      "ms": 104,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 4,
+      "task": "ja-en",
+      "question": "私は今朝、コーヒーを飲みました。",
+      "model": "plamo",
+      "answer": "I had coffee this morning.",
+      "ms": 72,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 5,
+      "task": "en-ja",
+      "question": "There are two dogs in the garden.",
+      "model": "plamo",
+      "answer": "庭に犬が2匹います。",
+      "ms": 93,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 5,
+      "task": "en-ja",
+      "question": "There are two dogs in the garden.",
+      "model": "qwen",
+      "answer": "庭には二匹の犬があります。",
+      "ms": 121,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 6,
+      "task": "en-ja",
+      "question": "There are three dogs in the garden.",
+      "model": "plamo",
+      "answer": "庭に犬が3匹います。",
+      "ms": 93,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 6,
+      "task": "en-ja",
+      "question": "There are three dogs in the garden.",
+      "model": "qwen",
+      "answer": "庭には三匹の犬があります。",
+      "ms": 119,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 7,
+      "task": "ja-en",
+      "question": "母は駅で父を待ちました。",
+      "model": "qwen",
+      "answer": "The mother waited for the father at the station.",
+      "ms": 133,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 7,
+      "task": "ja-en",
+      "question": "母は駅で父を待ちました。",
+      "model": "plamo",
+      "answer": "My mother waited for my father at the station.",
+      "ms": 104,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 8,
+      "task": "ja-en",
+      "question": "父は駅で母を待ちました。",
+      "model": "plamo",
+      "answer": "My father waited for my mother at the station.",
+      "ms": 108,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 8,
+      "task": "ja-en",
+      "question": "父は駅で母を待ちました。",
+      "model": "qwen",
+      "answer": "The father waited for the mother at the station.",
+      "ms": 136,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 9,
+      "task": "en-ja",
+      "question": "Did you buy rice yesterday?",
+      "model": "plamo",
+      "answer": "昨日、お米買いましたか？",
+      "ms": 71,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 9,
+      "task": "en-ja",
+      "question": "Did you buy rice yesterday?",
+      "model": "qwen",
+      "answer": "昨日、ごはんを買いましたか？",
+      "ms": 147,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 10,
+      "task": "en-ja",
+      "question": "Did you buy bread yesterday?",
+      "model": "plamo",
+      "answer": "昨日パン買いましたか？",
+      "ms": 63,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 10,
+      "task": "en-ja",
+      "question": "Did you buy bread yesterday?",
+      "model": "qwen",
+      "answer": "昨日、あなたはパンを買いましたか？",
+      "ms": 130,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 11,
+      "task": "ja-en",
+      "question": "机の下に猫がいます。",
+      "model": "plamo",
+      "answer": "There is a cat under the desk.",
+      "ms": 69,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 11,
+      "task": "ja-en",
+      "question": "机の下に猫がいます。",
+      "model": "qwen",
+      "answer": "There is a cat under the machine.",
+      "ms": 134,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 12,
+      "task": "ja-en",
+      "question": "机の上に猫がいます。",
+      "model": "qwen",
+      "answer": "There is a cat on the machine.",
+      "ms": 120,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 12,
+      "task": "ja-en",
+      "question": "机の上に猫がいます。",
+      "model": "plamo",
+      "answer": "There is a cat on the desk.",
+      "ms": 75,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 13,
+      "task": "en-ja",
+      "question": "I do not drink juice.",
+      "model": "plamo",
+      "answer": "ジュースは飲みません。",
+      "ms": 64,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 13,
+      "task": "en-ja",
+      "question": "I do not drink juice.",
+      "model": "qwen",
+      "answer": "私はジュースを飲みません。",
+      "ms": 122,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 14,
+      "task": "en-ja",
+      "question": "I do not drink milk.",
+      "model": "plamo",
+      "answer": "私は牛乳を飲みません。",
+      "ms": 64,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 14,
+      "task": "en-ja",
+      "question": "I do not drink milk.",
+      "model": "qwen",
+      "answer": "私は牛乳を飲みません。",
+      "ms": 121,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 15,
+      "task": "ja-en",
+      "question": "明日は銀行に行きません。",
+      "model": "qwen",
+      "answer": "I won't go to the bank tomorrow.",
+      "ms": 133,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 15,
+      "task": "ja-en",
+      "question": "明日は銀行に行きません。",
+      "model": "plamo",
+      "answer": "I won't go to the bank tomorrow.",
+      "ms": 94,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 16,
+      "task": "ja-en",
+      "question": "昨日は銀行に行きませんでした。",
+      "model": "qwen",
+      "answer": "I didn't go to the bank yesterday.",
+      "ms": 137,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 16,
+      "task": "ja-en",
+      "question": "昨日は銀行に行きませんでした。",
+      "model": "plamo",
+      "answer": "I didn't go to the bank yesterday.",
+      "ms": 95,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 17,
+      "task": "en-ja",
+      "question": "My older sister bought a red bag.",
+      "model": "qwen",
+      "answer": "私の兄妹が赤いバッグを買いました。",
+      "ms": 139,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 17,
+      "task": "en-ja",
+      "question": "My older sister bought a red bag.",
+      "model": "plamo",
+      "answer": "姉は赤いバッグを買いました。",
+      "ms": 75,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 18,
+      "task": "en-ja",
+      "question": "My younger sister bought a red bag.",
+      "model": "qwen",
+      "answer": "私の younger sister は、赤いバッグを買いました。",
+      "ms": 161,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 18,
+      "task": "en-ja",
+      "question": "My younger sister bought a red bag.",
+      "model": "plamo",
+      "answer": "妹は赤いバッグを買いました。",
+      "ms": 95,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 19,
+      "task": "ja-en",
+      "question": "兄は魚が好きです。",
+      "model": "qwen",
+      "answer": "His brother likes fish.",
+      "ms": 90,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 19,
+      "task": "ja-en",
+      "question": "兄は魚が好きです。",
+      "model": "plamo",
+      "answer": "My brother likes fish.",
+      "ms": 69,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 20,
+      "task": "ja-en",
+      "question": "弟は魚が好きです。",
+      "model": "qwen",
+      "answer": "My brother likes fish.",
+      "ms": 105,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 20,
+      "task": "ja-en",
+      "question": "弟は魚が好きです。",
+      "model": "plamo",
+      "answer": "My younger brother likes fish.",
+      "ms": 81,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 21,
+      "task": "en-ja",
+      "question": "The bus leaves at seven fifteen.",
+      "model": "qwen",
+      "answer": "バスは七時十五分に発車します。",
+      "ms": 153,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 21,
+      "task": "en-ja",
+      "question": "The bus leaves at seven fifteen.",
+      "model": "plamo",
+      "answer": "バスは7時15分に出発します。",
+      "ms": 105,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 22,
+      "task": "en-ja",
+      "question": "The bus leaves at seven fifty.",
+      "model": "qwen",
+      "answer": "バスは七時五十分に発車します。",
+      "ms": 160,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 22,
+      "task": "en-ja",
+      "question": "The bus leaves at seven fifty.",
+      "model": "plamo",
+      "answer": "バスは7時50分に出発します。",
+      "ms": 113,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 23,
+      "task": "ja-en",
+      "question": "映画は午後三時に始まります。",
+      "model": "plamo",
+      "answer": "The movie starts at three in the afternoon.",
+      "ms": 91,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 23,
+      "task": "ja-en",
+      "question": "映画は午後三時に始まります。",
+      "model": "qwen",
+      "answer": "The movie starts at 3 p.m.",
+      "ms": 137,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 24,
+      "task": "ja-en",
+      "question": "映画は午後三時に終わります。",
+      "model": "qwen",
+      "answer": "The movie ends at 3 p.m.",
+      "ms": 117,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 24,
+      "task": "ja-en",
+      "question": "映画は午後三時に終わります。",
+      "model": "plamo",
+      "answer": "The movie ends at three in the afternoon.",
+      "ms": 85,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 25,
+      "task": "en-ja",
+      "question": "This book is not expensive.",
+      "model": "plamo",
+      "answer": "この本は高くありません。",
+      "ms": 78,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 25,
+      "task": "en-ja",
+      "question": "This book is not expensive.",
+      "model": "qwen",
+      "answer": "この本は安価ではありません。",
+      "ms": 116,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 26,
+      "task": "en-ja",
+      "question": "This book was not expensive.",
+      "model": "plamo",
+      "answer": "この本は高くありませんでした。",
+      "ms": 57,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 26,
+      "task": "en-ja",
+      "question": "This book was not expensive.",
+      "model": "qwen",
+      "answer": "この本は安価でした。",
+      "ms": 120,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 27,
+      "task": "ja-en",
+      "question": "部屋は静かでした。",
+      "model": "qwen",
+      "answer": "The room was quiet.",
+      "ms": 116,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 27,
+      "task": "ja-en",
+      "question": "部屋は静かでした。",
+      "model": "plamo",
+      "answer": "The room was quiet.",
+      "ms": 93,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 28,
+      "task": "ja-en",
+      "question": "部屋は静かではありませんでした。",
+      "model": "plamo",
+      "answer": "The room was not quiet.",
+      "ms": 68,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 28,
+      "task": "ja-en",
+      "question": "部屋は静かではありませんでした。",
+      "model": "qwen",
+      "answer": "The room was not quiet.",
+      "ms": 95,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 29,
+      "task": "en-ja",
+      "question": "Please open this window.",
+      "model": "plamo",
+      "answer": "この窓を開けてください。",
+      "ms": 81,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 29,
+      "task": "en-ja",
+      "question": "Please open this window.",
+      "model": "qwen",
+      "answer": "この窓を開いてください。",
+      "ms": 128,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 30,
+      "task": "en-ja",
+      "question": "Please do not open this window.",
+      "model": "qwen",
+      "answer": "このウィンドウを開けませんようにお願いします。",
+      "ms": 153,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 30,
+      "task": "en-ja",
+      "question": "Please do not open this window.",
+      "model": "plamo",
+      "answer": "このウィンドウは開かないでください。",
+      "ms": 92,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 31,
+      "task": "ja-en",
+      "question": "ここで写真を撮ってもいいですか。",
+      "model": "plamo",
+      "answer": "May I take a picture here?",
+      "ms": 90,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 31,
+      "task": "ja-en",
+      "question": "ここで写真を撮ってもいいですか。",
+      "model": "qwen",
+      "answer": "May I take a photo here?",
+      "ms": 107,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 32,
+      "task": "ja-en",
+      "question": "ここで写真を撮らないでください。",
+      "model": "qwen",
+      "answer": "Please don't take a photo here.",
+      "ms": 116,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 32,
+      "task": "ja-en",
+      "question": "ここで写真を撮らないでください。",
+      "model": "plamo",
+      "answer": "Please don't take pictures here.",
+      "ms": 85,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 33,
+      "task": "en-ja",
+      "question": "I go to the library on foot.",
+      "model": "plamo",
+      "answer": "図書館へは歩いて行きます。",
+      "ms": 86,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 33,
+      "task": "en-ja",
+      "question": "I go to the library on foot.",
+      "model": "qwen",
+      "answer": "私は library に足で行きます。",
+      "ms": 140,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 34,
+      "task": "en-ja",
+      "question": "I go to the library by bus.",
+      "model": "qwen",
+      "answer": "私はバスで図書館に行きます。",
+      "ms": 142,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 34,
+      "task": "en-ja",
+      "question": "I go to the library by bus.",
+      "model": "plamo",
+      "answer": "バスで図書館に行きます。",
+      "ms": 82,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 35,
+      "task": "ja-en",
+      "question": "私は駅まで走りました。",
+      "model": "plamo",
+      "answer": "I ran to the station.",
+      "ms": 87,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 35,
+      "task": "ja-en",
+      "question": "私は駅まで走りました。",
+      "model": "qwen",
+      "answer": "I ran all the way to the station.",
+      "ms": 141,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 36,
+      "task": "ja-en",
+      "question": "私は駅から走りました。",
+      "model": "plamo",
+      "answer": "I ran from the station.",
+      "ms": 88,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 36,
+      "task": "ja-en",
+      "question": "私は駅から走りました。",
+      "model": "qwen",
+      "answer": "I ran from the station.",
+      "ms": 92,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 37,
+      "task": "en-ja",
+      "question": "My friend lives in Tokyo.",
+      "model": "qwen",
+      "answer": "私の友達は東京に住んでいます。",
+      "ms": 141,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 37,
+      "task": "en-ja",
+      "question": "My friend lives in Tokyo.",
+      "model": "plamo",
+      "answer": "私の友達は東京に住んでいます。",
+      "ms": 86,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 38,
+      "task": "en-ja",
+      "question": "My friend works in Tokyo.",
+      "model": "plamo",
+      "answer": "私の友人は東京で働いています。",
+      "ms": 76,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 38,
+      "task": "en-ja",
+      "question": "My friend works in Tokyo.",
+      "model": "qwen",
+      "answer": "私の友達は東京で働いています。",
+      "ms": 151,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 39,
+      "task": "ja-en",
+      "question": "日曜日はいつも休みます。",
+      "model": "qwen",
+      "answer": "On Sundays, they always rest.",
+      "ms": 126,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 39,
+      "task": "ja-en",
+      "question": "日曜日はいつも休みます。",
+      "model": "plamo",
+      "answer": "I always take Sundays off.",
+      "ms": 100,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 40,
+      "task": "ja-en",
+      "question": "日曜日は時々休みます。",
+      "model": "qwen",
+      "answer": "On Sundays, there are occasional breaks.",
+      "ms": 114,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 40,
+      "task": "ja-en",
+      "question": "日曜日は時々休みます。",
+      "model": "plamo",
+      "answer": "I sometimes take Sundays off.",
+      "ms": 89,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 41,
+      "task": "en-ja",
+      "question": "Is this your umbrella?",
+      "model": "plamo",
+      "answer": "これはあなたの傘ですか？",
+      "ms": 65,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 41,
+      "task": "en-ja",
+      "question": "Is this your umbrella?",
+      "model": "qwen",
+      "answer": "これはあなたの傘ですか？",
+      "ms": 113,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 42,
+      "task": "en-ja",
+      "question": "Is this your teacher's umbrella?",
+      "model": "plamo",
+      "answer": "これは先生の傘ですか？",
+      "ms": 83,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 42,
+      "task": "en-ja",
+      "question": "Is this your teacher's umbrella?",
+      "model": "qwen",
+      "answer": "これはあなたの先生の傘ですか？",
+      "ms": 112,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 43,
+      "task": "ja-en",
+      "question": "これは私の自転車です。",
+      "model": "plamo",
+      "answer": "This is my bicycle.",
+      "ms": 71,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 43,
+      "task": "ja-en",
+      "question": "これは私の自転車です。",
+      "model": "qwen",
+      "answer": "This is my bicycle.",
+      "ms": 90,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 44,
+      "task": "ja-en",
+      "question": "これは私の自転車ではありません。",
+      "model": "qwen",
+      "answer": "This is not my bicycle.",
+      "ms": 93,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 44,
+      "task": "ja-en",
+      "question": "これは私の自転車ではありません。",
+      "model": "plamo",
+      "answer": "This isn't my bicycle.",
+      "ms": 80,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 45,
+      "task": "en-ja",
+      "question": "I want to eat fish.",
+      "model": "plamo",
+      "answer": "魚が食べたいです。",
+      "ms": 71,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 45,
+      "task": "en-ja",
+      "question": "I want to eat fish.",
+      "model": "qwen",
+      "answer": "私は魚を食べたいです。",
+      "ms": 109,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 46,
+      "task": "en-ja",
+      "question": "I want to buy fish.",
+      "model": "qwen",
+      "answer": "魚を買いたいです。",
+      "ms": 120,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 46,
+      "task": "en-ja",
+      "question": "I want to buy fish.",
+      "model": "plamo",
+      "answer": "魚を買いたいです。",
+      "ms": 82,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 47,
+      "task": "ja-en",
+      "question": "私はまだ昼ご飯を食べていません。",
+      "model": "plamo",
+      "answer": "I haven't had lunch yet.",
+      "ms": 89,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 47,
+      "task": "ja-en",
+      "question": "私はまだ昼ご飯を食べていません。",
+      "model": "qwen",
+      "answer": "I haven't eaten my lunch yet.",
+      "ms": 118,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 48,
+      "task": "ja-en",
+      "question": "私はもう昼ご飯を食べました。",
+      "model": "qwen",
+      "answer": "I have already eaten my lunch.",
+      "ms": 117,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 48,
+      "task": "ja-en",
+      "question": "私はもう昼ご飯を食べました。",
+      "model": "plamo",
+      "answer": "I've already eaten lunch.",
+      "ms": 77,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 49,
+      "task": "en-ja",
+      "question": "I have two younger brothers.",
+      "model": "qwen",
+      "answer": "私は二人の年下の兄弟がいます。",
+      "ms": 141,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 49,
+      "task": "en-ja",
+      "question": "I have two younger brothers.",
+      "model": "plamo",
+      "answer": "私には弟が二人います。",
+      "ms": 83,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 50,
+      "task": "en-ja",
+      "question": "I have two older brothers.",
+      "model": "qwen",
+      "answer": "私は二人の兄がいます。",
+      "ms": 126,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 50,
+      "task": "en-ja",
+      "question": "I have two older brothers.",
+      "model": "plamo",
+      "answer": "私には兄が二人います。",
+      "ms": 78,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 51,
+      "task": "ja-en",
+      "question": "ここには誰もいません。",
+      "model": "plamo",
+      "answer": "There is no one here.",
+      "ms": 56,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 51,
+      "task": "ja-en",
+      "question": "ここには誰もいません。",
+      "model": "qwen",
+      "answer": "There is no one here.",
+      "ms": 120,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 52,
+      "task": "ja-en",
+      "question": "ここには何もありません。",
+      "model": "plamo",
+      "answer": "There's nothing here.",
+      "ms": 68,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 52,
+      "task": "ja-en",
+      "question": "ここには何もありません。",
+      "model": "qwen",
+      "answer": "There's nothing here.",
+      "ms": 95,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 53,
+      "task": "en-ja",
+      "question": "The station is in front of the school.",
+      "model": "plamo",
+      "answer": "駅は学校の前にあります。",
+      "ms": 88,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 53,
+      "task": "en-ja",
+      "question": "The station is in front of the school.",
+      "model": "qwen",
+      "answer": "駅は学校の前にあります。",
+      "ms": 127,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 54,
+      "task": "en-ja",
+      "question": "The station is behind the school.",
+      "model": "qwen",
+      "answer": "駅は学校の後ろです。",
+      "ms": 133,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 54,
+      "task": "en-ja",
+      "question": "The station is behind the school.",
+      "model": "plamo",
+      "answer": "駅は学校の裏にあります。",
+      "ms": 84,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 55,
+      "task": "ja-en",
+      "question": "ドアが開いています。",
+      "model": "qwen",
+      "answer": "The door is open.",
+      "ms": 109,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 55,
+      "task": "ja-en",
+      "question": "ドアが開いています。",
+      "model": "plamo",
+      "answer": "The door is open.",
+      "ms": 60,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 56,
+      "task": "ja-en",
+      "question": "私はドアを開けました。",
+      "model": "qwen",
+      "answer": "I opened the door.",
+      "ms": 86,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 56,
+      "task": "ja-en",
+      "question": "私はドアを開けました。",
+      "model": "plamo",
+      "answer": "I opened the door.",
+      "ms": 82,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 57,
+      "task": "en-ja",
+      "question": "I studied Japanese for two hours.",
+      "model": "plamo",
+      "answer": "私は2時間日本語を勉強しました。",
+      "ms": 83,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 57,
+      "task": "en-ja",
+      "question": "I studied Japanese for two hours.",
+      "model": "qwen",
+      "answer": "私は日本語を2時間勉強しました。",
+      "ms": 146,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 58,
+      "task": "en-ja",
+      "question": "I studied Japanese at two o'clock.",
+      "model": "plamo",
+      "answer": "2時に日本語を勉強しました。",
+      "ms": 87,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 58,
+      "task": "en-ja",
+      "question": "I studied Japanese at two o'clock.",
+      "model": "qwen",
+      "answer": "私は2時ごろに日本語を勉強しました。",
+      "ms": 163,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 59,
+      "task": "ja-en",
+      "question": "私は田中さんに本をあげました。",
+      "model": "qwen",
+      "answer": "I gave a book to Tanaka.",
+      "ms": 123,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 59,
+      "task": "ja-en",
+      "question": "私は田中さんに本をあげました。",
+      "model": "plamo",
+      "answer": "I gave Mr. Tanaka a book.",
+      "ms": 99,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 60,
+      "task": "ja-en",
+      "question": "私は田中さんに本をもらいました。",
+      "model": "qwen",
+      "answer": "I borrowed a book from Tanaka.",
+      "ms": 130,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 60,
+      "task": "ja-en",
+      "question": "私は田中さんに本をもらいました。",
+      "model": "plamo",
+      "answer": "I received a book from Mr. Tanaka.",
+      "ms": 82,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 61,
+      "task": "grammar",
+      "question": "What is the difference between 飲みました and 飲みませんでした? Give one example of each.",
+      "model": "qwen",
+      "answer": "Sure! Here's the simple difference:\n\n- **飲みました** (nomimashimashita) = \"I drank\" (positive – you did it)  \n- **飲みませんでした** (nomimashimashita) = \"I did not drink\" (negative – you didn’t do it)\n\n🔹 Example of 飲みました:  \n私はお茶を飲みました。  \nI drank tea.\n\n🔹 Example of 飲みませんでした:  \n私はお茶を飲みませんでした。  \nI did not drink tea.  \n\n(Note: The reading \"nomimashimashita\" is the same for both, but the meaning changes based on the context.)",
+      "ms": 1356,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 62,
+      "task": "grammar",
+      "question": "Explain は and が in 私は猫が好きです。 Does は always mark the subject?",
+      "model": "qwen",
+      "answer": "Yes, **は** usually marks the subject in a sentence.\n\nIn **私は猫が好きです**:\n\n- **私** (watakushi) = \"I\"  \n- **は** = marks \"I\" as the subject  \n- **猫** (neko) = \"cat\"  \n- **が** = marks \"cat\" as the object of \"like\"  \n- **好き** (suki) = \"like\"  \n- **です** = \"is\"\n\nSo: \"I like cats.\"\n\n👉 **は** shows that \"I\" is the subject (the person doing the action).  \n👉 **が** shows that \"cat\" is the thing being liked (the object).\n\n✅ Yes, **は** usually marks the subject — it's like saying \"I\" is the main person in the sentence.\n\nBut note: in some cases, **は** can also show contrast or emphasis, not just subject. For example:  \n\"私は猫",
+      "ms": 1917,
+      "finish": "length",
+      "grade": "fix"
+    },
+    {
+      "case": 63,
+      "task": "grammar",
+      "question": "Why に in 学校に行きます and で in 学校で勉強します?",
+      "model": "qwen",
+      "answer": "Great question!\n\nIn Japanese, **に** and **で** both mean \"at\" or \"in,\" but they are used in different situations.\n\n👉 **学校に行きます** – \"I go to school\"  \n- **に** is used when you **go to a place** (like a school, store, house).  \n- It means you **move to** that place.  \n- Think: \"I go **to** school.\"\n\n👉 **学校で勉強します** – \"I study at school\"  \n- **で** is used when you do something **at a place** (like studying, eating, working).  \n- It means you **do an activity** at that place.  \n- Think: \"I study **at** school.\"\n\nSo:  \n- **に** = going to a place (movement)  \n- **で** = doing something at a place (activity)\n\nSimple example:  \n- お家に帰ります → \"I go",
+      "ms": 1918,
+      "finish": "length",
+      "grade": "note"
+    },
+    {
+      "case": 64,
+      "task": "vocab",
+      "question": "Explain 食べる. Give the reading in hiragana, an English meaning and one example.",
+      "model": "qwen",
+      "answer": "**hiragana:** taberu  \n**English meaning:** to eat  \n**Example:** Watashi wa onigiri o taberu.  \n(I eat rice balls.)",
+      "ms": 397,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 65,
+      "task": "vocab",
+      "question": "What does あめ mean? Can we tell without context?",
+      "model": "qwen",
+      "answer": "Yes, \"あめ\" (ame) means \"rain\" in Japanese.\n\nWe can usually tell what \"あめ\" means without context because it's a common word for \"rain.\"\n\nExample:  \n\"あめがふりかえった\" → \"It started to rain.\"\n\nSo, in simple English:  \n\"あめ\" = \"rain\" ✅",
+      "ms": 753,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 66,
+      "task": "chat",
+      "question": "I am a beginner. Ask me one short question in polite Japanese about breakfast. Wait for my answer.",
+      "model": "qwen",
+      "answer": "おはようございます！  \n朝ごはんに何がありますか？（What do you have for breakfast?）  \n（ひらがなで：あさごはんになんがありますか？）",
+      "ms": 476,
+      "finish": "stop",
+      "grade": "note"
+    },
+    {
+      "case": 67,
+      "task": "grammar",
+      "question": "Explain the difference between 猫がいます and 本があります.",
+      "model": "qwen",
+      "answer": "Sure!\n\n**猫がいます** means \"There is a cat.\"  \n→ It says there is a cat in the room or place.\n\n**本があります** means \"There is a book.\"  \n→ It says there is a book in the room or place.\n\nSimple difference:  \n- \"猫\" = cat  \n- \"本\" = book  \n\nSo, one talks about a cat, the other about a book.  \nThey are similar in structure (there is + thing), but the thing is different.  \n\nExample:  \n- お部屋に猫がいます → There is a cat in the room.  \n- お部屋に本があります → There is a book in the room.",
+      "ms": 1403,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 68,
+      "task": "grammar",
+      "question": "A student wrote 昨日、学校に行きません。 They meant they did not go yesterday. Correct it in polite Japanese and explain briefly.",
+      "model": "qwen",
+      "answer": "Sure! The corrected polite version is:\n\n**昨日、学校に行きませんでした。**\n\nBrief explanation:  \nThe student wrote \"行きません\" which sounds like a negative statement of a future action (\"won't go\"). But \"yesterday\" means the past, so we need the past negative form. In polite Japanese, to say \"I did not go\" in the past, we use **\"行かなかった\"** (for casual) or **\"行きませんでした\"** (for polite).  \n\"行きませんでした\" is the polite past negative of \"iku\" (to go).  \nSo, \"昨日、学校に行きませんでした\" means \"I did not go to school yesterday.\" ✅",
+      "ms": 1388,
+      "finish": "stop",
+      "grade": "ok"
+    },
+    {
+      "case": 69,
+      "task": "grammar",
+      "question": "In パンを食べます, why is を used? How is it pronounced here?",
+      "model": "qwen",
+      "answer": "In **パンを食べます**, the **を** is used because it shows **what** you are doing — in this case, **eating** (たべます).  \n\nIt means: \"I eat bread.\"  \n\n👉 **を** connects the action (食べます) with the object (パン).  \nIt's like saying: \"I eat [bread].\"  \n\n**Pronunciation**:  \n- **を** is pronounced like **\"wo\"** (as in \"wo\" of \"woof\").  \n- So **パンを食べます** sounds like: **\"pan wo tabemasu\"**  \n- (PAN-wo-TA-be-ma-su)\n\n✅ Simple rule:  \nUse **を** when you're doing something to something (eating, drinking, writing, etc.).  \n→ \"I eat bread\" → **パンを食べます**  \n\nEasy! 😊",
+      "ms": 1761,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 70,
+      "task": "grammar",
+      "question": "Can I say 学生です without saying 私は first? Explain briefly.",
+      "model": "qwen",
+      "answer": "Yes, you can say **学生です** without saying **私です** first.\n\nIn Japanese, **学生です** means \"I am a student\" — it's a direct statement. You don't need to say **私です** (I am) before it, because \"student\" already implies \"I am.\"\n\nFor example:\n- 私は学生です → \"I am a student\" (more formal, full)\n- 学生です → \"I am a student\" (common, natural in daily speech)\n\nSo, **学生です** is fine and natural — no need to say \"I am\" first. ✅\n\n(Just remember: in casual speech, people often skip \"I am\" when it's clear from context.)",
+      "ms": 1469,
+      "finish": "stop",
+      "grade": "fix"
+    },
+    {
+      "case": 71,
+      "task": "vocab",
+      "question": "Read 一日 in 一日中 and 四月一日. Why are the readings different?",
+      "model": "qwen",
+      "answer": "Great question!\n\nIn Japanese, the word **\"一日\"** can be read in different ways depending on the context — especially when it's part of a phrase.\n\nLet’s look at the two examples:\n\n1. **一日中** (ichinichi naka)  \n   → This means \"all day long\" or \"throughout the day.\"  \n   Here, **一日** is used as a unit of time (one day).  \n   So it's read as **いちにち** (ichinichi), not \"ichi-ichi.\"\n\n2. **四月一日** (shigatsu ichi-nichi)  \n   → This means \"the 1st of April.\"  \n   Here, **一日** means \"the 1st day\" of a month.  \n   So it's read as **いちにち** (ichi-nichi), which is \"1st day.\"\n\n👉 So why are the readings different?\n\nActually, **they are not different**",
+      "ms": 1904,
+      "finish": "length",
+      "grade": "fix"
+    },
+    {
+      "case": 72,
+      "task": "chat",
+      "question": "Ask one question about a hobby in beginner Japanese. Give the English meaning on a new line.",
+      "model": "qwen",
+      "answer": "何がお気に入りの趣味ですか？  \nWhat is your favorite hobby?",
+      "ms": 216,
+      "finish": "stop",
+      "grade": "ok"
+    }
+  ]
+}
